@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate QR Code</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <input type="text" placeholder="Type your text here">
+        <div class="qr-image hide">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=Example">
+        </div>
+        <button>Generate QR Code</button>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
